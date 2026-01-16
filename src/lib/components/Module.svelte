@@ -80,10 +80,6 @@
   <Content>
     <p>{level ? `Level ${level}` : ''} <span class="capitalize font-italic">{pensum ? `(${pensum})` : ''}</span></p>
     <h1 class="font-extrabold">{`M${moduleNr} ${moduleData[moduleNr].name}`}</h1>
-
-    {#each current.options as option, index (`${current.q}-${option}-${index}`)}
-{/each}
-    
   
     <Grid>
       <Row>
